@@ -58,17 +58,25 @@ I'm especially interested in:
 
 <div align="center">
 
-### Frontend
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,ts,tailwind,bootstrap,sass&theme=dark" />
+### Languages
+<img src="https://skillicons.dev/icons?i=kotlin,ts,js,php,python,java,c,cpp,html,css&theme=dark" />
 
-### Backend
-<img src="https://skillicons.dev/icons?i=nodejs,php,laravel,python,django&theme=dark" />
+### Frameworks
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,svelte,laravel,express,flask,wordpress,tailwind,nodejs&theme=dark" />
 
-### Database
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase,supabase&theme=dark" />
+### Mobile
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark" />
+<img src="https://img.shields.io/badge/Jetpack%20Compose-111111?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
+<img src="https://img.shields.io/badge/React%20Native%20(Expo)-111111?style=for-the-badge&logo=expo&logoColor=white" />
+
+### Backend & Database
+<img src="https://skillicons.dev/icons?i=supabase,firebase,postgres,mysql,sqlite,mongodb&theme=dark" />
 
 ### DevOps & Tools
-<img src="https://skillicons.dev/icons?i=git,github,docker,aws,linux,postman,figma,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cloudflare,vercel,docker,git,github,linux,postman,figma,vscode&theme=dark" />
+<img src="https://img.shields.io/badge/Telegram%20Bot%20API-111111?style=for-the-badge&logo=telegram&logoColor=white" />
+<img src="https://img.shields.io/badge/REST%20APIs-111111?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/cPanel-111111?style=for-the-badge&logo=cpanel&logoColor=white" />
 
 ### AI & Development
 <img src="https://img.shields.io/badge/AI--Assisted%20Development-111111?style=for-the-badge&logo=googlegemini&logoColor=white" />
